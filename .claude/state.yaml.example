@@ -1,0 +1,27 @@
+# state.yaml — SOT (Single Source of Truth)
+# War Situation Room Builder Workflow
+# Only the Orchestrator writes to this file (Absolute Criterion 2).
+# All agents access read-only.
+#
+# Copy this file to state.yaml when starting a new workflow execution:
+#   cp state.yaml.example state.yaml
+
+workflow:
+  name: "war-situation-room-builder"
+  current_phase: "completed"
+  current_step: 11
+  status: "completed"
+
+  parent_genome:
+    source: "AgenticWorkflow"
+    version: "2026-03-16"
+    inherited_dna:
+      - "absolute-criteria"
+      - "sot-pattern"
+      - "3-phase-structure"
+      - "4-layer-qa"
+      - "safety-hooks"
+      - "adversarial-review"
+      - "decision-log"
+      - "context-preservation"
+      - "cross-step-traceability"
