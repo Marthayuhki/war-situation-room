@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-03-16",
+    "time": "12:09",
+    "actor": "미국",
+    "target": "이란",
+    "event_type": "공격",
+    "summary": "드론보복 위협속 열린 오스카… 케데헌, 3개벽 깨며 ‘화룡점정’",
+    "source": "문화일보",
+    "url": "https://n.news.naver.com/mnews/article/021/0002777478?sid=103"
+  },
+  {
+    "date": "2026-03-16",
+    "time": "11:39",
+    "actor": "이란",
+    "target": "미국",
+    "event_type": "기타",
+    "summary": "[오늘 트럼프는] \"이란하르그섬, 재미 삼아 또 공격할 수도\"",
+    "source": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0008828177?sid=104"
+  }
+]

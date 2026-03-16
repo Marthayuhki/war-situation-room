@@ -1,0 +1,14 @@
+{
+  "last_run": "2026-03-16T12:13:48",
+  "inferred_war_start_date": "2026-03-16",
+  "total_articles_collected": 20,
+  "queries_used": [
+    "이란 미국 전쟁",
+    "이란 미국 공격",
+    "이란 미국 교전"
+  ],
+  "date_range": {
+    "start": "2026-02-14",
+    "end": "2026-03-16"
+  }
+}
